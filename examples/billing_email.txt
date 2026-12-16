@@ -1,0 +1,13 @@
+From: Northwind Paper Co. Billing <billing@northwind.example>
+To: Accounts Payable team
+Subject: Your invoice INV-82244 from Northwind Paper Co.
+
+Hi there,
+
+Please find attached invoice #INV-82244 dated 05/10/2026 for 4 items.
+The amount due is USD 7,952.20 (incl. tax of 722.93).
+
+Questions? Just reply to billing@northwind.example.
+
+Thanks,
+Northwind Paper Co. billing team
